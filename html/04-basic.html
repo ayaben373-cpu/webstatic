@@ -10,34 +10,56 @@
 <body>
 	<!-- Toujours valider le document HTML (https://validator.w3.org) -->
 	
-	
 	<!-- Links -->
 	<!-- Liens internes et externes (path/file)  (chemin relatif / URL absolue) -->
 	
 	<!-- Lien de téléchargement -->
+	<!-- ajouter l'attribut boléen download pour le référencement et l'accesibilité -->
+    <p>
+    <a href="notes/cours.pdf" download>Chargez les notes de cours</a>
+    </p>
+
 
 	<!-- Images -->
 	<!-- Le texte alternatif transmet l’information utile lorsque l’image ne peut pas être perçue. -->
 
+	<img src="images/pomme.jpg" alt="Pomme dans une main" width="300" height="200">
+
 	<!-- width et height permettent au navigateur de réserver la place de l’image. loading="lazy" peut différer le chargement des images éloignées de la zone visible. -->
+
+	<p>
+	<img 
+	src="images/panier-pommes.jpg" 
+	alt="Pomme dans un panier" 
+	width="400" 
+	height="320">
+	</p>
 
 	<!-- Image transparente (fond) -->
 		
 	<!-- Images liens -->
 	<!-- Une image peut devenir cliquable lorsqu’elle est placée dans un lien <a>. -->
 
+	<a href="03-syntax.html">
+		<img src="images/paysagepont.jpg" alt="Pont">
+	</a>
+
 
 	<!-- Attribut rel -->
+	<p>
+		<a href="search.php" rel="search">Recherche</a><br>
+		<a href="https://www.namur-cadets.be" target="_blank" rel="noopener noreferrer"		>EAFC</a>
+	</p>
+
 	<!-- Il définit la relation entre le lien et la ressource liée 
 	 	ex: <link rel="stylesheet" href="css/template.css">
 		ex: <a href="articles.html" rel="prev">Retour aux articles</a>
-		liste non exhaustive: prev, nex, icon, help, licence...
+		liste non exhaustive: prev, nex, icon, help, licence, search...
 		Pour des raisons de sécurité, les attributs noopener et noreferrer peuvent être utilisés pour un lien externe (target="_blank")
 		noopener: coupe la connexion JavaScript avec l'onglet d'origine
 		noreferrer: ne transmet pas de données au nouveau site (HTTP)
 	-->
 
-	
 	
 </body>
 </html>
